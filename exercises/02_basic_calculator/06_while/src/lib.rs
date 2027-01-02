@@ -8,7 +8,6 @@ pub fn factorial(mut n: u32) -> u32 {
     result
 }
 
-
 #[cfg(test)]
 mod tests {
     use crate::factorial;
