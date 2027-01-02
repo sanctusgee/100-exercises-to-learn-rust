@@ -2,9 +2,13 @@
 /// `13` if `n` is divisible by `3`,
 /// `17` otherwise.
 fn magic_number(n: u32) -> u32 {
-    if n % 2 == 0 { 12 }
-    else if n % 3 == 0 { 13 }
-    else { 17 }
+    if n % 2 == 0 {
+        12
+    } else if n % 3 == 0 {
+        13
+    } else {
+        17
+    }
 }
 
 // The problem with above code is that an even number such as 6,
